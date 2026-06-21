@@ -1,0 +1,31 @@
+*{box-sizing:border-box}body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;margin:0;background:#f5f7fb;color:#1a2233}
+.container{max-width:1050px;margin:32px auto;padding:0 20px}
+header h1{margin:0 0 4px;font-size:28px}
+.sub{color:#5b6478;margin:0 0 20px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+.card{background:#fff;border-radius:16px;padding:22px;box-shadow:0 6px 24px rgba(20,30,60,.08)}
+.card h2{margin-top:0;font-size:18px}
+label{display:block;font-size:13px;color:#4b5568;margin-bottom:10px}
+input, select{width:100%;padding:10px 12px;margin-top:5px;border:1px solid #d6dbe7;border-radius:10px;background:#fbfcff;font-size:14px}
+input:focus,select:focus{outline:none;border-color:#5b7cff;background:#fff}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.checkbox{display:flex;align-items:center;gap:8px}
+.checkbox input{width:auto;margin:0}
+button{width:100%;padding:13px;border:0;border-radius:12px;background:#3b5bff;color:#fff;font-weight:600;font-size:15px;cursor:pointer;margin-top:6px}
+button:hover{background:#2d49d6}
+.hint{font-size:12px;color:#7a8295}
+.result-card .result{border-radius:14px;padding:18px;background:#f7f8fc}
+.result.fraud{background:#fff2f2;border:1px solid #ffd4d4}
+.result.legit{background:#f1fff4;border:1px solid #c9f2d2}
+.badge{font-size:18px;font-weight:700}
+.score{margin-top:8px;font-size:15px}
+.meter{height:10px;background:#e5e8f0;border-radius:99px;overflow:hidden;margin-top:8px}
+.fill{height:100%;background:linear-gradient(90deg,#ff9b3d,#ff3d5a);transition:width .4s}
+.result.legit .fill{background:linear-gradient(90deg,#24c47a,#12a86b)}
+.alert{margin-top:12px;padding:10px 12px;border-radius:10px;background:#ffe8e8;color:#a11d2a;font-weight:600;font-size:13px}
+.alert.ok{background:#e6fbee;color:#137a46}
+.model-used{font-size:12px;color:#6b7285;margin-top:6px}
+.features-list{margin-top:18px;font-size:13px;color:#4b5568}
+.features-list ul{padding-left:18px}
+footer{margin-top:22px;text-align:center;color:#8a91a3;font-size:12px}
